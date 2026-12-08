@@ -18,16 +18,34 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "The Unplanned Route",
-  "url": "https://travelingana.github.io/"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://travelingana.github.io/#website",
+      "name": "The Unplanned Route",
+      "url": "https://travelingana.github.io/",
+      "publisher": {"@id": "https://travelingana.github.io/#organization"}
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://travelingana.github.io/#organization",
+      "name": "The Unplanned Route",
+      "url": "https://travelingana.github.io/",
+      "description": "Solo travel guides written from first-hand experience in Asia.",
+      "founder": {
+        "@type": "Person",
+        "name": "Anastasiia Nikolaeva",
+        "url": "https://travelingana.github.io/about.html"
+      }
+    }
+  ]
 }
 </script>
 </head>
 <body>
 <header>
-  <a class="brand" href="index.html">The Unplanned Route</a>
-  <nav><a href="index.html">Guides</a><a href="about.html">About</a></nav>
+  <a class="brand" href="/">The Unplanned Route</a>
+  <nav><a href="/">Guides</a><a href="about.html">About</a></nav>
 </header>
 <main>
   <figure class="hero">
